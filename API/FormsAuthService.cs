@@ -21,9 +21,9 @@ namespace API
 
         public Task<ClaimsPrincipal?> GetUserFromFormsAuthCookieAsync(HttpContext context)
         {
-            var cookieName = _config["CookieName"];
-            var appName = _config["ApplicationName"];
-            var sharedKeyLocation = _config["SharedKeyFileLocation"];
+            var cookieName = _config["FormsAuth:CookieName"];
+            var appName = _config["FormsAuth:ApplicationName"];
+            var sharedKeyLocation = _config["FormsAuth:SharedKeyFileLocation"];
 
             if (string.IsNullOrEmpty(cookieName) ||
                 string.IsNullOrEmpty(appName) ||
