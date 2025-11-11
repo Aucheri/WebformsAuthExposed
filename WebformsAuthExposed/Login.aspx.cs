@@ -18,7 +18,7 @@ namespace WebformsAuthExposed
             }
         }
 
-        private void btnSubmit_Click(object sender, EventArgs e)
+        protected void btnSubmit_Click(object sender, EventArgs e)
         {
             if (string.IsNullOrEmpty(tbUserName.Text) || string.IsNullOrEmpty(tbPassword.Text))
             {
