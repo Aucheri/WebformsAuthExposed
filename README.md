@@ -235,8 +235,6 @@ WebformsAuthExposed/
 -   **YARP** (Yet Another Reverse Proxy)
 -   **SQL Server** (ASP.NET Membership Database)
 -   **Forms Authentication**
--   **Bootstrap 5.2.3**
--   **jQuery 3.7.0**
 
 ## 📖 Learn More
 
