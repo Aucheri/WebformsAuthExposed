@@ -69,9 +69,9 @@ In `YARP/appsettings.json`, routes are prioritized from top to bottom:
 -   Legacy fallback catches unmigrated pages
 -   Eventually remove legacy cluster when migration is complete
 
-### Sample React Frontend
+### [Sample React Frontend](https://github.com/Aucheri/webforms-react-integration)
 
-https://github.com/Aucheri/webforms-react-integration
+---
 
 ## 🚀 Quick Start
 
@@ -243,3 +243,4 @@ WebformsAuthExposed/
 -   [YARP Documentation](https://microsoft.github.io/reverse-proxy/)
 -   [ASP.NET Forms Authentication](https://docs.microsoft.com/en-us/aspnet/web-forms/overview/older-versions-security/introduction/an-overview-of-forms-authentication-cs)
 -   [ASP.NET Membership Provider](<https://docs.microsoft.com/en-us/previous-versions/aspnet/yh26yfzy(v=vs.100)>)
+-   [Sample React Frontend](https://github.com/Aucheri/webforms-react-integration/blob/main/README.md)
