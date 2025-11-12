@@ -12,8 +12,9 @@ namespace WebformsAuthExposed
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (Request.QueryString.AllKeys.Contains("Logout"))
+            if (Request.QueryString.AllKeys.Contains("logout"))
             {
+                Console.WriteLine("Loggin out");
                 Logout();
             }
         }
